@@ -1,0 +1,29 @@
+# Gradle & Build
+.gradle/
+build/
+app/build/
+captures/
+.navigation/
+output.json
+
+# Local configuration (API keys, SDK path)
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+.DS_Store
+
+# Keystores & secrets
+*.jks
+*.keystore
+
+# Android Profiler / C++ / External native builds
+.cxx/
+.externalNativeBuild/
+*.apk
+*.aab
+*.ap_
+*.dex
